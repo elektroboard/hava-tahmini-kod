@@ -169,6 +169,10 @@ def main():
         mgm_yol = VERI / "mgm" / f"{s}_{bugun.isoformat()}.csv"
         try:
             mgm = kaynaklar.mgm_tahmin(bugun, b["il"])
+            if mgm_yol.exists():  # öğleden sonra MGM tablosu bugünü içermeyebilir: sabahki bugün satırını koru
+                eski = pd.read_csv(mgm_yol)
+                if bugun.isoformat() not in set(mgm["tarih"]) and bugun.isoformat() in set(eski["tarih"]):
+                    mgm = pd.concat([eski[eski["tarih"] == bugun.isoformat()], mgm], ignore_index=True)
             mgm.to_csv(mgm_yol, index=False)
         except Exception as e:  # MGM okunamazsa bizim tahmin yine de yayınlanır
             print(f"   MGM okunamadı: {e}", flush=True)
