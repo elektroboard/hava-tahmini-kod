@@ -4997,7 +4997,8 @@ ankara,2026-11-27,12.2,-3.1,0.0,Ogimet SYNOP,10.2,12.0
 ankara,2026-11-28,12.8,0.8,0.0,Ogimet SYNOP,11.8,12.0
 ankara,2026-11-29,13.3,0.8,0.0,Ogimet SYNOP,12.7,13.0
 ankara,2026-11-30,5.6,2.2,0.0,Ogimet SYNOP,6.5,5.0
-ankara,2026-12-01,,0.2,,Ogimet SYNOP,3.3,3.0
+ankara,2026-12-01,4.2,0.2,2.2,Ogimet SYNOP,3.3,3.0
+ankara,2026-12-02,,-0.1,,Ogimet SYNOP,4.2,3.0
 istanbul,2003-01-01,13.4,4.0,,Meteostat,,
 istanbul,2003-01-02,6.8,3.6,,Meteostat,,
 istanbul,2003-01-03,11.8,6.0,,Meteostat,,
@@ -13579,7 +13580,8 @@ istanbul,2026-11-27,16.7,4.5,0.0,Ogimet SYNOP,16.5,16.0
 istanbul,2026-11-28,15.9,12.3,0.7,Ogimet SYNOP,16.9,17.0
 istanbul,2026-11-29,9.5,9.3,4.0,Ogimet SYNOP,13.8,13.0
 istanbul,2026-11-30,7.7,6.0,8.2,Ogimet SYNOP,8.4,9.0
-istanbul,2026-12-01,,4.1,,Ogimet SYNOP,7.5,8.0
+istanbul,2026-12-01,6.4,4.1,14.0,Ogimet SYNOP,7.5,8.0
+istanbul,2026-12-02,,4.0,,Ogimet SYNOP,8.5,8.0
 izmir,2003-11-21,21.5,,,Meteostat,,
 izmir,2003-11-22,21.0,10.6,0.0,Meteostat,,
 izmir,2003-11-23,20.7,10.5,0.0,Meteostat,,
@@ -18478,7 +18480,8 @@ izmir,2026-11-27,17.8,4.2,0.0,Ogimet SYNOP,19.1,19.0
 izmir,2026-11-28,18.3,10.6,0.0,Ogimet SYNOP,18.8,19.0
 izmir,2026-11-29,17.6,10.2,0.0,Ogimet SYNOP,18.9,19.0
 izmir,2026-11-30,14.8,10.3,0.0,Ogimet SYNOP,15.4,14.0
-izmir,2026-12-01,,8.2,,Ogimet SYNOP,12.7,12.0
+izmir,2026-12-01,12.1,8.2,0.0,Ogimet SYNOP,12.7,12.0
+izmir,2026-12-02,,6.5,,Ogimet SYNOP,12.0,10.0
 konya,2003-01-01,8.6,-2.3,,Meteostat,,
 konya,2003-01-02,6.8,0.9,,Meteostat,,
 konya,2003-01-03,7.6,0.0,0.0,Meteostat,,
@@ -25742,4 +25745,5 @@ konya,2026-11-27,14.8,-6.5,0.0,Ogimet SYNOP,13.1,16.0
 konya,2026-11-28,11.1,-2.3,0.0,Ogimet SYNOP,11.5,13.0
 konya,2026-11-29,12.4,-0.8,0.0,Ogimet SYNOP,12.6,14.0
 konya,2026-11-30,5.2,-0.8,0.0,Ogimet SYNOP,6.1,6.0
-konya,2026-12-01,,0.6,,Ogimet SYNOP,3.4,3.0
+konya,2026-12-01,1.9,0.6,1.4,Ogimet SYNOP,3.4,3.0
+konya,2026-12-02,,-1.5,,Ogimet SYNOP,1.9,2.0
