@@ -1,16 +1,16 @@
-== 2026-12-04
+== 2026-12-05
 -- Ankara
-   yarın: -0.1°/4.8° (MGM 0.0/5.0), 14 gün tahmin, 5 karne satırı
+   yarın: -0.6°/2.5° (MGM -2.0/2.0), 13 gün tahmin, 5 karne satırı
 -- İstanbul
    MGM İstanbul deneme 1/3 başarısız: Page.goto: net::ERR_TIMED_OUT at https://www.mgm.gov.tr/tahmin/il-ve-ilceler.asp
-   yarın: 4.5°/7.8° (MGM 4.0/7.0), 14 gün tahmin, 5 karne satırı
+   yarın: 3.3°/6.4° (MGM 2.0/6.0), 13 gün tahmin, 5 karne satırı
 -- İzmir
    MGM İzmir deneme 1/3 başarısız: Page.goto: net::ERR_TIMED_OUT at https://www.mgm.gov.tr/tahmin/il-ve-ilceler.asp
-   yarın: 5.8°/13.5° (MGM 6.0/13.0), 14 gün tahmin, 5 karne satırı
+   yarın: 5.0°/10.5° (MGM 6.0/9.0), 13 gün tahmin, 5 karne satırı
 -- Konya
    MGM Konya deneme 1/3 başarısız: Page.goto: net::ERR_TIMED_OUT at https://www.mgm.gov.tr/tahmin/il-ve-ilceler.asp
-   yarın: -5.1°/1.8° (MGM -3.0/2.0), 14 gün tahmin, 5 karne satırı
+   yarın: -3.2°/0.1° (MGM -1.0/0.0), 13 gün tahmin, 5 karne satırı
    yayın: gönderildi
-Tahmin_Masasi.html: 4807 KB
+Tahmin_Masasi.html: 4806 KB
 Yayınlanan şehirler: Ankara, İstanbul, İzmir, Konya
-web/ dosyaları yazıldı: 56 ileri, 20 karne, 25756 gözlem satırı (14:36)
+web/ dosyaları yazıldı: 52 ileri, 20 karne, 25756 gözlem satırı (07:35)
