@@ -789,7 +789,7 @@
       const kucuk = (a, b) => atm.sayi(a) !== null && atm.sayi(b) !== null && +a < +b;
       const buyuk = (a, b) => atm.sayi(a) !== null && atm.sayi(b) !== null && +a > +b;
       tr.append(
-        hucre(r.kac_gun_once + " gün önce"),
+        hucre(r.kac_gun_once === 0 ? "Aynı gün (bugün)" : r.kac_gun_once + " gün önce"),
         hucre(atm.derece(r.en_yuksek_mgm_hata), kucuk(r.en_yuksek_mgm_hata, r.en_yuksek_bizim_hata)),
         hucre(atm.derece(r.en_yuksek_bizim_hata), kucuk(r.en_yuksek_bizim_hata, r.en_yuksek_mgm_hata)),
         hucre(atm.derece(r.en_dusuk_mgm_hata), kucuk(r.en_dusuk_mgm_hata, r.en_dusuk_bizim_hata)),
