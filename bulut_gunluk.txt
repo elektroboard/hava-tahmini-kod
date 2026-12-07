@@ -1,13 +1,13 @@
 == 2026-12-07
 -- Ankara
-   yarın: -3.8°/-0.7° (MGM -4.0/-1.0), 13 gün tahmin, 5 karne satırı
+   yarın: -3.9°/-0.6° (MGM -4.0/-1.0), 14 gün tahmin, 5 karne satırı
 -- İstanbul
-   yarın: 0.6°/5.5° (MGM 0.0/5.0), 13 gün tahmin, 5 karne satırı
+   yarın: 0.7°/5.6° (MGM 1.0/6.0), 14 gün tahmin, 5 karne satırı
 -- İzmir
-   yarın: 0.9°/9.7° (MGM 1.0/8.0), 13 gün tahmin, 5 karne satırı
+   yarın: 1.0°/9.3° (MGM 2.0/8.0), 14 gün tahmin, 5 karne satırı
 -- Konya
-   yarın: -7.8°/-2.7° (MGM -5.0/-2.0), 13 gün tahmin, 5 karne satırı
+   yarın: -9.0°/-2.7° (MGM -6.0/-2.0), 14 gün tahmin, 5 karne satırı
    yayın: gönderildi
-Tahmin_Masasi.html: 4807 KB
+Tahmin_Masasi.html: 4810 KB
 Yayınlanan şehirler: Ankara, İstanbul, İzmir, Konya
-web/ dosyaları yazıldı: 52 ileri, 20 karne, 25764 gözlem satırı (07:36)
+web/ dosyaları yazıldı: 56 ileri, 20 karne, 25768 gözlem satırı (14:33)
