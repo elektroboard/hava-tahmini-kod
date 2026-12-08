@@ -1,20 +1,19 @@
 == 2026-12-08
 -- Ankara
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-   yarın: -4.8°/0.2° (MGM -5.0/1.0), 13 gün tahmin, 5 karne satırı
+   yarın: -4.4°/0.5° (MGM -4.0/1.0), 14 gün tahmin, 6 karne satırı
 -- İstanbul
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-   yarın: 2.1°/7.7° (MGM 4.0/8.0), 13 gün tahmin, 5 karne satırı
+   yarın: 2.2°/7.9° (MGM 4.0/8.0), 14 gün tahmin, 6 karne satırı
 -- İzmir
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-   yarın: 0.6°/12.3° (MGM 3.0/13.0), 13 gün tahmin, 5 karne satırı
+   yarın: 0.6°/11.4° (MGM 3.0/13.0), 14 gün tahmin, 6 karne satırı
 -- Konya
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
    Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-   yarın: -11.3°/-2.3° (MGM -11.0/0.0), 13 gün tahmin, 5 karne satırı
+   yarın: -11.4°/-1.8° (MGM -11.0/-2.0), 14 gün tahmin, 6 karne satırı
    yayın: gönderildi
-Tahmin_Masasi.html: 4808 KB
+Tahmin_Masasi.html: 4812 KB
 Yayınlanan şehirler: Ankara, İstanbul, İzmir, Konya
-web/ dosyaları yazıldı: 52 ileri, 20 karne, 25768 gözlem satırı (07:49)
+web/ dosyaları yazıldı: 56 ileri, 24 karne, 25772 gözlem satırı (14:47)
