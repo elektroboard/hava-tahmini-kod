@@ -14,12 +14,10 @@
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
-   yarın: -0.2°/2.8° (MGM -1.0/4.0), 13 gün tahmin, 6 karne satırı
+   yarın: -0.5°/3.1° (MGM -1.0/3.0), 14 gün tahmin, 6 karne satırı
 -- İstanbul
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
@@ -36,9 +34,8 @@
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
-   yarın: 5.7°/11.8° (MGM 8.0/11.0), 13 gün tahmin, 6 karne satırı
+   yarın: 6.8°/12.1° (MGM 8.0/12.0), 14 gün tahmin, 6 karne satırı
 -- İzmir
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
@@ -55,9 +52,8 @@
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
-   yarın: 8.1°/15.8° (MGM 8.0/16.0), 13 gün tahmin, 6 karne satırı
+   yarın: 7.5°/15.4° (MGM 9.0/15.0), 14 gün tahmin, 6 karne satırı
 -- Konya
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
@@ -74,8 +70,8 @@
   warnings.warn(depr_msg, FutureWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)
-   yarın: -5.8°/3.7° (MGM -2.0/3.0), 13 gün tahmin, 6 karne satırı
+   yarın: -5.5°/4.9° (MGM -2.0/5.0), 14 gün tahmin, 6 karne satırı
    yayın: gönderildi
-Tahmin_Masasi.html: 4811 KB
+Tahmin_Masasi.html: 4813 KB
 Yayınlanan şehirler: Ankara, İstanbul, İzmir, Konya
-web/ dosyaları yazıldı: 52 ileri, 24 karne, 25776 gözlem satırı (07:48)
+web/ dosyaları yazıldı: 56 ileri, 24 karne, 25780 gözlem satırı (14:35)
