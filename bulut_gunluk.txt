@@ -1,83 +1,51 @@
 == 2026-12-23
 -- Ankara
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   yarın: 1.7°/11.6° (MGM 0.0/13.0), 13 gün tahmin, 6 karne satırı
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Ankara için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
 -- İstanbul
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   yarın: 8.2°/13.3° (MGM 7.0/13.0), 13 gün tahmin, 6 karne satırı
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   İstanbul için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
 -- İzmir
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   yarın: 10.8°/18.6° (MGM 10.0/18.0), 13 gün tahmin, 6 karne satırı
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   İzmir için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
 -- Konya
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   Open-Meteo yanıt vermedi (deneme 1/5): HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=120)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
-  warnings.warn(depr_msg, FutureWarning)
-   yarın: -2.4°/12.4° (MGM 3.0/13.0), 13 gün tahmin, 6 karne satırı
-   yayın: gönderildi
-Tahmin_Masasi.html: 4821 KB
-Yayınlanan şehirler: Ankara, İstanbul, İzmir, Konya
-web/ dosyaları yazıldı: 52 ileri, 24 karne, 25832 gözlem satırı (09:20)
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Konya için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+Hiçbir şehir için tahmin üretilemedi; panel güncellenmemeli.
+== 2026-12-23
+-- Ankara
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Ankara için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+-- İstanbul
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   İstanbul için tahmin alınamadı, bugün atlanıyor: HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+-- İzmir
+   Open-Meteo yanıt vermedi (deneme 1/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 2/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 3/5): HTTP 429: {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+   Open-Meteo yanıt vermedi (deneme 4/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
+   Open-Meteo yanıt vermedi (deneme 5/5): HTTP 429: {"reason":"Daily API request limit exceeded. Please try again tomorrow.","error":true}
