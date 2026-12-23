@@ -205,6 +205,7 @@ def main():
             print(f"   bugün tahmini üretilemedi: {e}", flush=True)
         yeni_kayit = pd.DataFrame([{"sehir": s, "tahmin_tarihi": bugun.isoformat(), "tarih": r["tarih"],
                                     "bizim_tmax": r["en_yuksek"], "bizim_tmin": r["en_dusuk"], "bizim_yagis": r["yagis_olasiligi"],
+                                    "eski_tmax": r.get("en_yuksek_eski"), "eski_tmin": r.get("en_dusuk_eski"),  # ek değişkensiz yöntem, karşılaştırma için
                                     "mgm_en_yuksek": r["mgm_en_yuksek"], "mgm_en_dusuk": r["mgm_en_dusuk"], "mgm_hadise": r["mgm_hadise"],
                                     "met_en_yuksek": r["met_en_yuksek"], "met_en_dusuk": r["met_en_dusuk"], "met_yagis_mm": r["met_yagis_mm"]}
                                    for r in satirlar if r["kac_gun_sonra"] <= 7])
@@ -214,6 +215,7 @@ def main():
             yeni_kayit = pd.concat([yeni_kayit, pd.DataFrame([{
                 "sehir": s, "tahmin_tarihi": bugun.isoformat(), "tarih": bugun.isoformat(),
                 "bizim_tmax": bt["en_yuksek"], "bizim_tmin": bt["en_dusuk"], "bizim_yagis": bt["yagis"],
+                "eski_tmax": bt.get("en_yuksek_eski"), "eski_tmin": bt.get("en_dusuk_eski"),
                 "mgm_en_yuksek": temiz(mb["mgm_en_yuksek"]) if mb is not None else None,
                 "mgm_en_dusuk": temiz(mb["mgm_en_dusuk"]) if mb is not None else None,
                 "mgm_hadise": mb["mgm_hadise"] if mb is not None and isinstance(mb["mgm_hadise"], str) else None}])], ignore_index=True)

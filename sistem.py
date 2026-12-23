@@ -46,6 +46,69 @@ def model_arsivi(sehir: str) -> dict:
     return {m: pd.read_csv(klasor / f"{m}.csv", parse_dates=["time"]).set_index("time") for m in MODELLER}
 
 
+# ---------- ek değişkenler (bulut, rüzgâr, nem, çiy noktası) ----------
+EK = ["cloud_cover", "wind_speed_10m", "relative_humidity_2m", "dew_point_2m"]
+EK_KULLAN = True  # False yapılırsa sistem eski haline döner
+
+
+def ek_gunluk(saatlik, zaman, sutun, n):
+    """Saatlik tabloyu gece (00-08) ve gündüz (10-16) ortalamalarına çevirir; sütunlar <değişken>_<dilim>_t<n>."""
+    gun, c = zaman.dt.normalize(), {}
+    for v in EK:
+        x = pd.to_numeric(saatlik[sutun(v)], errors="coerce")
+        for ad, maske in (("gece", zaman.dt.hour <= 8), ("gunduz", zaman.dt.hour.between(10, 16))):
+            c[f"{v}_{ad}_t{n}"] = x[maske].groupby(gun[maske]).mean()
+    return pd.DataFrame(c)
+
+
+def ek_arsivi(sehir):
+    yol = VERI / "ek" / f"{sehir}.csv"
+    return pd.read_csv(yol, parse_dates=["time"]).set_index("time") if EK_KULLAN and yol.exists() else None
+
+
+def ek_sec(tablo, h):
+    """h gün öncesine ait sütunlar, ufuk eki atılmış adlarla."""
+    sutunlar = [c for c in tablo.columns if c.endswith(f"_t{h}")]
+    return tablo[sutunlar].rename(columns=lambda c: c.rsplit("_t", 1)[0])
+
+
+def guncel_ek(sehir, bugun, gun=7):
+    """Bugün ve sonraki günler için ek değişkenler (modellerin ortalaması). Alınamazsa None."""
+    b = SEHIRLER[sehir]
+    try:
+        r = _al("https://api.open-meteo.com/v1/forecast", params={
+            "latitude": b["lat"], "longitude": b["lon"], "timezone": "Europe/Istanbul",
+            "hourly": ",".join(EK), "models": ",".join(MODELLER), "start_date": pd.Timestamp(bugun).date().isoformat(),
+            "end_date": (pd.Timestamp(bugun) + pd.Timedelta(days=gun)).date().isoformat()})
+        s = pd.DataFrame(r.json()["hourly"])
+        t = pd.to_datetime(s.pop("time"))
+        for v in EK:
+            kol = [f"{v}_{m}" for m in MODELLER if f"{v}_{m}" in s]
+            s[v] = s[kol].apply(pd.to_numeric, errors="coerce").mean(axis=1)
+        return ek_gunluk(s, t, lambda v: v, 0).rename(columns=lambda c: c[:-3])
+    except Exception as e:
+        print(f"   ek değişkenler alınamadı, eski yöntem kullanılacak: {e}", flush=True)
+        return None
+
+
+def ek_tahmin(sehir, h, deg, gun, obs, arsiv, earsiv, simdi_ek, M):
+    """Ek değişkenli modelle tek günlük tahmin; veri eksikse None."""
+    if earsiv is None or simdi_ek is None or gun not in simdi_ek.index:
+        return None
+    yeni = simdi_ek.loc[[gun]]
+    Z, y, _, nt = egitim_verisi(sehir, h, deg, obs, arsiv)
+    X = ek_sec(earsiv, h).reindex(Z.index)
+    yeni = yeni.reindex(columns=X.columns)
+    ok = X.notna().all(axis=1)
+    if ok.sum() < 300 or yeni.isna().any(axis=1).iloc[0]:
+        return None
+    Z2 = pd.concat([Z[ok], X[ok]], axis=1)
+    m = mos().fit(Z2, y[ok])
+    dun = pd.Timestamp(gun) - pd.Timedelta(days=h + 1)
+    Zn = ozellik(M, np.array([nt.loc[gun.day_of_year]]), np.array([obs[DEG[deg]].get(dun, np.nan)]))
+    return float(m.predict(pd.concat([Zn, yeni], axis=1)[Z2.columns])[0])
+
+
 def normal_tablosu(seri: pd.Series, bas=2003, son=2023) -> pd.Series:
     """Yılın her günü (1-366) için ±7 gün yumuşatılmış ortalama."""
     ref = seri.loc[str(bas):str(son)].dropna()
@@ -202,6 +265,8 @@ def canli_tahmin(sehir, bugun, obs=None):
     arsiv = model_arsivi(sehir)
     simdi = guncel_modeller(sehir, bugun)
     dun = pd.Timestamp(bugun) - pd.Timedelta(days=1)
+    earsiv = ek_arsivi(sehir)
+    simdi_ek = guncel_ek(sehir, bugun) if earsiv is not None else None
     satirlar = []
     for gun in simdi["tmax"].index:
         h = (gun - pd.Timestamp(bugun)).days
@@ -221,7 +286,10 @@ def canli_tahmin(sehir, bugun, obs=None):
                 m = mos().fit(Z, y)
                 d = obs[DEG[deg]].get(dun, np.nan)
                 Zn = ozellik(M, np.array([nt.loc[gun.day_of_year]]), np.array([d]))
-                satir[DEG[deg]] = round(float(m.predict(Zn[Z.columns])[0]), 1)
+                eski = float(m.predict(Zn[Z.columns])[0])
+                yeni = ek_tahmin(sehir, h, deg, gun, obs, arsiv, earsiv, simdi_ek, M)
+                satir[DEG[deg] + "_eski"] = round(eski, 1)
+                satir[DEG[deg]] = round(eski if yeni is None else yeni, 1)
             Z, y, _ = yagis_egitim(sehir, h, obs, arsiv)
             c = lojistik().fit(Z, y)
             satir["yagis_olasiligi"] = round(100 * float(c.predict_proba(yagis_ozellik(My)[Z.columns])[0, 1]))
@@ -251,13 +319,17 @@ def bugun_tahmin(sehir, bugun, obs=None):
     Mx, Mn, My = simdi["tmax"].loc[[gun]], simdi["tmin"].loc[[gun]], simdi["yagis"].loc[[gun]]
     if int(Mx.notna().sum(axis=1).iloc[0]) < 2:
         return None
-    dun = gun - pd.Timedelta(days=1)
+    earsiv = ek_arsivi(sehir)
+    simdi_ek = guncel_ek(sehir, bugun, gun=0) if earsiv is not None else None
     sonuc = {}
     for deg, M in (("tmax", Mx), ("tmin", Mn)):
         Z, y, _, nt = egitim_verisi(sehir, 0, deg, obs, arsiv)
         m = mos().fit(Z, y)
-        Zn = ozellik(M, np.array([nt.loc[gun.day_of_year]]), np.array([obs[DEG[deg]].get(dun, np.nan)]))
-        sonuc[DEG[deg]] = round(float(m.predict(Zn[Z.columns])[0]))
+        Zn = ozellik(M, np.array([nt.loc[gun.day_of_year]]), np.array([obs[DEG[deg]].get(gun - pd.Timedelta(days=1), np.nan)]))
+        eski = float(m.predict(Zn[Z.columns])[0])
+        yeni = ek_tahmin(sehir, 0, deg, gun, obs, arsiv, earsiv, simdi_ek, M)
+        sonuc[DEG[deg] + "_eski"] = round(eski)
+        sonuc[DEG[deg]] = round(eski if yeni is None else yeni)
     Z, y, _ = yagis_egitim(sehir, 0, obs, arsiv)
     c = lojistik().fit(Z, y)
     sonuc["yagis"] = round(100 * float(c.predict_proba(yagis_ozellik(My)[Z.columns])[0, 1]))
