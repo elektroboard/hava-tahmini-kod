@@ -17,7 +17,46 @@ AYLAR = {"Ocak": 1, "Şubat": 2, "Mart": 3, "Nisan": 4, "Mayıs": 5, "Haziran": 
          "Ağustos": 8, "Eylül": 9, "Ekim": 10, "Kasım": 11, "Aralık": 12}
 
 
-def mgm_tahmin(bugun: date, il: str = "Ankara", konum: bool = False):
+MGM_SERVIS = "https://servis.mgm.gov.tr/web/"
+MGM_HADISE = {
+    "A": "Açık", "AB": "Az Bulutlu", "PB": "Parçalı Bulutlu", "CB": "Çok Bulutlu",
+    "HY": "Hafif Yağmurlu", "Y": "Yağmurlu", "KY": "Kuvvetli Yağmurlu", "KKY": "Karla Karışık Yağmurlu",
+    "HKY": "Hafif Kar Yağışlı", "K": "Kar Yağışlı", "YKY": "Yoğun Kar Yağışlı",
+    "HSY": "Hafif Sağanak Yağışlı", "SY": "Sağanak Yağışlı", "KSY": "Kuvvetli Sağanak Yağışlı",
+    "MSY": "Mevzi Sağanak Yağışlı", "DY": "Dolu", "GSY": "Gökgürültülü Sağanak Yağışlı",
+    "KGY": "Kuvvetli Gökgürültülü Sağanak Yağışlı", "SIS": "Sisli", "PUS": "Puslu", "DMN": "Dumanlı",
+    "KF": "Toz veya Kum Fırtınası", "R": "Rüzgarlı", "GKR": "Güneyli Kuvvetli Rüzgar",
+    "KKR": "Kuzeyli Kuvvetli Rüzgar", "SCK": "Sıcak", "SGK": "Soğuk",
+}
+
+
+def _mgm_al(yol, **params):
+    """MGM sitesinin kendi veri servisi (site bulut sunucularına açılmıyor, servis açılıyor)."""
+    r = requests.get(MGM_SERVIS + yol, params=params, timeout=60,
+                     headers={"Origin": "https://www.mgm.gov.tr", "User-Agent": "Mozilla/5.0"})
+    r.raise_for_status()
+    return r.json()
+
+
+def _mgm_servis(il, konum=False):
+    merkez = _mgm_al("merkezler", il=il)[0]
+    t = _mgm_al("tahminler/gunluk", istno=merkez["gunlukTahminIstNo"])[0]
+    kayit = []
+    for n in (1, 2, 3, 4, 5, 0):  # Gun0: liste bugünü içermiyorsa bugünün değeri
+        tarih, dusuk, yuksek = t.get(f"tarihGun{n}"), t.get(f"enDusukGun{n}"), t.get(f"enYuksekGun{n}")
+        if not tarih or dusuk in (None, -9999) or yuksek in (None, -9999):
+            continue
+        kod = t.get(f"hadiseGun{n}") or ""
+        kayit.append({"tarih": tarih[:10], "mgm_en_dusuk": float(dusuk), "mgm_en_yuksek": float(yuksek),
+                      "mgm_hadise": MGM_HADISE.get(kod, kod)})
+    df = pd.DataFrame(kayit).drop_duplicates("tarih").sort_values("tarih").reset_index(drop=True)
+    if len(df) < 5:
+        raise RuntimeError(f"MGM servisi eksik veri döndürdü: {il} ({len(df)} gün)")
+    yer = {"rakim": float(merkez["yukseklik"]), "enlem": merkez["enlem"], "boylam": merkez["boylam"]}
+    return (df, yer) if konum else df
+
+
+def _mgm_siteden(bugun: date, il: str = "Ankara", konum: bool = False):
     """Aralıklı yavaşlamaya karşı 3 deneme."""
     son = None
     for deneme in range(3):
@@ -28,6 +67,15 @@ def mgm_tahmin(bugun: date, il: str = "Ankara", konum: bool = False):
             print(f"   MGM {il} deneme {deneme + 1}/3 başarısız: {str(e)[:80]}", flush=True)
             time.sleep(15)
     raise son
+
+
+def mgm_tahmin(bugun: date, il: str = "Ankara", konum: bool = False):
+    """MGM 5 günlük tahmini: önce veri servisi, olmazsa site (tarayıcı ile)."""
+    try:
+        return _mgm_servis(il, konum)
+    except Exception as e:
+        print(f"   MGM servisi okunamadı, site deneniyor: {e}", flush=True)
+        return _mgm_siteden(bugun, il, konum)
 
 
 def _mgm_tahmin(bugun: date, il: str = "Ankara", konum: bool = False):
