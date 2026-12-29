@@ -1,0 +1,12 @@
+servis merkezler: 200 1.087249s
+00.000Z","tarihGun4":"2027-01-01T00:00:00.000Z","tarihGun5":"2027-01-02T00:00:00.000Z","enDusukGun0":2,"enDusukNemGun0":-9999,"enYuksekGun0":5,"enYuksekNemGun0":-9999,"hadiseGun0":"KKY","ruzgarHizGun0":-9999,"ruzgarYonGun0":-9999,"tarihGun0":"2026-12-29T00:00:00.000Z"}]
+servis gunluk: 200 0.649181s
+site: 000 30.001636s
+servis merkezler: 200 1.127220s
+00.000Z","tarihGun4":"2027-01-01T00:00:00.000Z","tarihGun5":"2027-01-02T00:00:00.000Z","enDusukGun0":2,"enDusukNemGun0":-9999,"enYuksekGun0":5,"enYuksekNemGun0":-9999,"hadiseGun0":"KKY","ruzgarHizGun0":-9999,"ruzgarYonGun0":-9999,"tarihGun0":"2026-12-29T00:00:00.000Z"}]
+servis gunluk: 200 0.662969s
+site: 000 30.000886s
+servis merkezler: 200 0.509566s
+00.000Z","tarihGun4":"2027-01-01T00:00:00.000Z","tarihGun5":"2027-01-02T00:00:00.000Z","enDusukGun0":2,"enDusukNemGun0":-9999,"enYuksekGun0":5,"enYuksekNemGun0":-9999,"hadiseGun0":"KKY","ruzgarHizGun0":-9999,"ruzgarYonGun0":-9999,"tarihGun0":"2026-12-29T00:00:00.000Z"}]
+servis gunluk: 200 0.987405s
+site: 000 30.002615s
